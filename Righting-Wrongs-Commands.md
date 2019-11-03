@@ -1,13 +1,11 @@
 # Next Session
-## Show the date for the next session.
-Command:   
+## Show the date for the next session.  
 **.next_session**  
 Aliases: next, Next  
 Description:  
 Displays the date and time of the next session along with a countdown.  
 
 ## Update the date for the next session. Admin only.
-Command:  
 **.next_session update** _date [time]_  
 Aliases - None  
 Updates the date and time of the next session, the date given must be a future date. If no time is given it takes 17:30 as the default. Format for the date and time is dd/mm/yy hh:mm with time being in 24 hour.   
