@@ -16,15 +16,17 @@ Example:
 > .next update 07/11/19 17:30
 
 ## Sessions
+### Show the number of sessions so far.
 **.sessions**  
 Aliases - played  
 Shows the number of sessions in the database.
 
-**.session** _session_number_  
+### Show the details of a paticular session.
+**.session** _session number_  
 Aliases - None  
 Shows the details for a given session number, the number entered must be between 1 and the total number of sessions.
 
-AO
+### Add a new session.
 **.session add** _[date] [notes]_   
 Aliases - None
 Adds a new session to the database, if no date is given its takes the date the command was run, if no notes are given the field is left blank. Please note due to the way this works with discord to add notes you must specify a date.
