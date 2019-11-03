@@ -1,11 +1,11 @@
+# Righting Wrongs Commands
+***
 Format is:  
 AO - are admin only commands, restricted to the list of discord ids in the util.py file.
 Command <parameters>, any in [] are optional  
 Aliases - other names the command can be called by  
 Description  
 
-# Righting Wrongs Commands
-***
 ## Next Session
 .next_session  
 Aliases - next, Next  
