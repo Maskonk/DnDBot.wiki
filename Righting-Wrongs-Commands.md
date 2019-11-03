@@ -40,7 +40,7 @@ Aliases: None
 Description:  
 Overwrites the existing notes with the given notes. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
 
-
+  
 ## Near Total Party Kills (TPKs)
 ### Show the number of Near TPKs to far.
 **.near_tpks**
