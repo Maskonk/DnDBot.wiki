@@ -19,14 +19,17 @@ Example:
 ### Show the number of sessions so far.
 **.sessions**  
 Aliases - played  
+Description:  
 Shows the number of sessions in the database.
 
 ### Show the details of a paticular session.
 **.session** _session number_  
 Aliases - None  
+Description:  
 Shows the details for a given session number, the number entered must be between 1 and the total number of sessions.
 
 ### Add a new session.
 **.session add** _[date] [notes]_   
-Aliases - None
+Aliases - None   
+Description:  
 Adds a new session to the database, if no date is given its takes the date the command was run, if no notes are given the field is left blank. Please note due to the way this works with discord to add notes you must specify a date.
