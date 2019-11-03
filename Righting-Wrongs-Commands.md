@@ -1,22 +1,20 @@
-Format is:  
-AO - are admin only commands, restricted to the list of discord ids in the util.py file.   
-**Command** _parameters_, Command names are in bold, all parameters are in italics, any parameters in [] are optional  
-Aliases - other names the command can be called by  
-Description  
-
-## Next Session
+# Next Session
+## Show the date for the next session.
+Command:   
 **.next_session**  
-Aliases - next, Next  
+Aliases: next, Next  
+Description:  
 Displays the date and time of the next session along with a countdown.  
 
-AO   
+## Update the date for the next session. Admin only.
+Command:  
 **.next_session update** _date [time]_  
 Aliases - None  
-Used to update the date and time of the next session, the date given must be a future date. If no time is given it takes 17:30 as the default. Format for the date and time is dd/mm/yy hh:mm with time being in 24 hour.   
-> Example:   
+Updates the date and time of the next session, the date given must be a future date. If no time is given it takes 17:30 as the default. Format for the date and time is dd/mm/yy hh:mm with time being in 24 hour.   
+Example:   
 > .next update 07/11/19 17:30
 
-## Sessions
+# Sessions
 **.sessions**  
 Aliases - played  
 Shows the number of sessions in the database.
@@ -24,3 +22,8 @@ Shows the number of sessions in the database.
 **.session** _session_number_  
 Aliases - None  
 Shows the details for a given session number, the number entered must be between 1 and the total number of sessions.
+
+AO
+**.session add** _[date] [notes]_   
+Aliases - None
+Adds a new session to the database, if no date is given its takes the date the command was run, if no notes are given the field is left blank. Please note due to the way this works with discord to add notes you must specify a date.
