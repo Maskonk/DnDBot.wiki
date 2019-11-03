@@ -1,4 +1,4 @@
-Optional parameters are enclosed in []
+All of the commands spefic to the Righting Wrongs campaign. Optional parameters are enclosed in []
 ## Next Session
 ### Show the date for the next session.  
 **.next_session**  
@@ -28,7 +28,7 @@ Aliases - None
 Description:  
 Shows the details for a given session number, the number entered must be between 1 and the total number of sessions.
 
-### Add a new session.
+### Add a new session. Admin only
 **.session add** _[date] [notes]_   
 Aliases - None   
 Description:  
