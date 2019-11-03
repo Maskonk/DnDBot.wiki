@@ -52,3 +52,9 @@ Overwrites the existing notes with the given notes. Notes must be enclosed with 
 Aliases: tpks, neartpks  
 Description:  
 Shows the number of Near Total Party Kills in the database.
+
+### Show the details of a paticular near tpk.
+**.near_tpk** \<near tpk number\>  
+Aliases: tpk, neartpk  
+Description: 
+Shows the details for a given near tpk number, the number entered must be between 1 and the total number of near tpks.
