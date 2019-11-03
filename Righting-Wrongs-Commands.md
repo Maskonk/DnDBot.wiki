@@ -1,4 +1,6 @@
 All of the commands spefic to the Righting Wrongs campaign. Command names are in bold and parameters enclosed in <>. Optional parameters are enclosed in square brackets [].
+***
+
 ## Next Session
 ### Show the date for the next session.  
 **.next_session**  
@@ -14,6 +16,8 @@ Updates the date and time of the next session, the date given must be a future d
 
 Example:   
 > .next update 07/11/19 17:30
+
+***
 
 ## Sessions
 ### Show the number of sessions so far.
@@ -40,7 +44,8 @@ Aliases: None
 Description:  
 Overwrites the existing notes with the given notes. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
 
-  
+***
+
 ## Near Total Party Kills (TPKs)
 ### Show the number of Near TPKs to far.
 **.near_tpks**
