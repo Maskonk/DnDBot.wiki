@@ -1,11 +1,12 @@
-# Next Session
-## Show the date for the next session.  
+Optional parameters are enclosed in []
+## Next Session
+### Show the date for the next session.  
 **.next_session**  
 Aliases: next, Next  
 Description:  
 Displays the date and time of the next session along with a countdown.  
 
-## Update the date for the next session. Admin only.
+### Update the date for the next session. Admin only.
 **.next_session update** _date [time]_  
 Aliases - None  
 Description:  
@@ -14,7 +15,7 @@ Updates the date and time of the next session, the date given must be a future d
 Example:   
 > .next update 07/11/19 17:30
 
-# Sessions
+## Sessions
 **.sessions**  
 Aliases - played  
 Shows the number of sessions in the database.
