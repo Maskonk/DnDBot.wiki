@@ -1,4 +1,4 @@
-All of the commands spefic to the Righting Wrongs campaign. Optional parameters are enclosed in []
+All of the commands spefic to the Righting Wrongs campaign. Command names are in bold and parameters in italics. Optional parameters are enclosed in square brackets []
 ## Next Session
 ### Show the date for the next session.  
 **.next_session**  
