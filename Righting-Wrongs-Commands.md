@@ -48,13 +48,19 @@ Overwrites the existing notes with the given notes. Notes must be enclosed with 
 
 ## Near Total Party Kills (TPKs)
 ### Show the number of Near TPKs to far.
-**.near_tpks**
+**.near_tpks**  
 Aliases: tpks, neartpks  
 Description:  
 Shows the number of Near Total Party Kills in the database.
 
-### Show the details of a paticular near tpk.
+### Show the details of a paticular Near TPK.
 **.near_tpk** \<near tpk number\>  
 Aliases: tpk, neartpk  
-Description: 
+Description:  
 Shows the details for a given near tpk number, the number entered must be between 1 and the total number of near tpks.
+
+### Add a new Near TPK. Admin Only
+**.near_tpk add** \<session number\> [\<notes\>]  
+Aliases: None  
+Description:  
+Adds a new Near TPK to the database, if no notes are given the field is left blank. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
