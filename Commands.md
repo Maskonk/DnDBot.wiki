@@ -8,4 +8,13 @@ Description
 
 Commands prefixed with AO are admin only commands, restricted to the list of discord ids in the util.py file.
 
-# General D&D Commands
+## Utility Commands
+**.suggestion**  
+Aliases: Suggestion  
+Description:  
+Gives information on how to submit suggestions for the bot.
+
+**.github**  
+Aliases: code  
+Description:  
+Gives a link to this git repo for those who want to see the code.
