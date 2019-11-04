@@ -8,6 +8,8 @@ Description
 
 Commands prefixed with AO are admin only commands, restricted to the list of discord ids in the util.py file.
 
+***
+
 ## Utility Commands
 **.suggestion**  
 Aliases: Suggestion  
