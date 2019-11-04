@@ -70,3 +70,16 @@ Adds a new Near TPK to the database, if no notes are given the field is left bla
 Aliases: None  
 Description:  
 Overwrites the existing notes with the given notes. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
+
+## Other commands
+### World Anvil.
+**.world_anvil**
+Aliases: wa, WA, WorldAnvil, Worldanvil, worldanvil  
+Description:   
+Gives the link to the world anvil page for the campaign lore.
+
+### Calender.
+**.calender**
+Aliases: None  
+Description:  
+Gives the link to the calender page for the campaign.
