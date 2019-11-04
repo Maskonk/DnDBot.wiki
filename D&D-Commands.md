@@ -1,1 +1,1 @@
-filler
+All of the D&D commands that are not spefic to the Righting Wrongs campaign. Command names are in bold and parameters enclosed in <>. Optional parameters are enclosed in square brackets [].
