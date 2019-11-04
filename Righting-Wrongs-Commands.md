@@ -64,3 +64,9 @@ Shows the details for a given near tpk number, the number entered must be betwee
 Aliases: None  
 Description:  
 Adds a new Near TPK to the database, if no notes are given the field is left blank. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
+
+### Update the notes for a Near TPK. Admin Only
+**.near_tpk update** \<near tpk number\> \<notes\>  
+Aliases: None  
+Description:  
+Overwrites the existing notes with the given notes. Notes must be enclosed with quotes "" otherwise it sees each word as another parameter and will only store the first word of the notes entered.
